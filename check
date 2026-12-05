@@ -1,1 +1,7 @@
 true
+sp = true
+ac = true
+hwid = false
+# HWID whitelist table below (only checked when line 4 is "true")
+# Put 64-char HwidGen HMAC-SHA256 HWIDs one per line, "name = hwid", or inside a table:
+# friend1 = 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
