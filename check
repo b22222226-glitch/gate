@@ -1,5 +1,5 @@
 true
-sp = true
+sp = false
 ac = true
 hwid = false
 # HWID whitelist table below (only checked when line 4 is "true")
